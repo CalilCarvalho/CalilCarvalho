@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    src="./assets/matrix-contributions.gif?v=49048591768-1"
+    src="./assets/matrix-contributions.gif?v=49186430258-1"
     alt="Matrix-style GitHub contribution animation"
     width="1000"
   />
